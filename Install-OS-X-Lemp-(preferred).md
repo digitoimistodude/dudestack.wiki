@@ -1,1 +1,0 @@
-Follow [the Installation instructions of native LEMP components on Mac](https://github.com/digitoimistodude/osx-lemp-setup)
