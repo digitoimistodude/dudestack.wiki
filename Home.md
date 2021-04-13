@@ -13,28 +13,6 @@ We hope you enjoy!
 - You need to have a Mac. We have successfully got this working on Windows 10 and WSL. Check out this guide [here](https://rolle.design/local-server-on-windows-10-for-wordpress-theme-development). However we don't use Windows professionally and do not recommend it as a main development device
 - You are not scared of command line and tinkering
 
-## Table of contents
-
-1. [Setting up](#setting-up)
-3. [Requirements](#requirements)
-3. [Install requirements](#install-requirements)
-4. [Install macOS LEMP (preferred)](#install-macos-lemp-preferred)
-5. [Install dudestack](#install-dudestack)
-6. [Install devtools (optional)](#install-devtools-optional)
-7. [Install starter theme](#install-starter-theme)
-8. [How to generate local site specific HTTPS certificates (optional)](#how-to-generate-local-site-specific-https-certificates-optional)
-9. [Building blocks for SCSS, jQuery, PHP](#building-blocks-for-scss-jquery-php)
-    1. [For building](#for-building)
-    2. [For developing and designing](#for-developing-and-designing)
-        1. [Layout](#layout)
-        2. [Typography](#typography)
-        3. [Effects](#effects)
-        4. [WordPress-themes](#wordpress-themes)
-        5. [Freebies](#freebies)
-        6. [Inspiration and useful parts](#inspiration-and-useful-parts)
-    3. [For testing and debugging](#for-testing-and-debugging)
-    4. [Other apps and tools included in daily workflow](#other-apps-and-tools-included-in-daily-workflow)
-
 ### Setting up
 
 These will be installed if you follow the instructions:
