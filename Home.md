@@ -39,7 +39,7 @@ Follow [the Installation instructions of native LEMP components on Mac](https://
 ## Install dudestack
 
 1. Clone [dudestack](https://github.com/digitoimistodude/dudestack) to your Projects directory with `cd ~/Projects && git clone https://github.com/digitoimistodude/dudestack`
-2. Run `cd ~/Projects/dudestack && sh bin/setup.sh` and complete the setup process
+2. Run `cd ~/Projects/dudestack && sh bin/macos.sh` and complete the setup process
 3. Run `createproject` and wait the script to run through. **Note:** It's intended that every project name is one word, written in lowercase.
 
 ## Install starter theme
